@@ -1,0 +1,12 @@
+*.classpath
+*.project
+*.target
+*.properties
+*.MF
+*.class
+*.prefs
+*./target/generated-sources
+*./target/generated-test-sources/test-annotations
+*./target/test-classes/com/mkpoutoe/hibernate/hibernate_first_project/.class
+./target/classes/META-INF/MANIFEST.MF
+./target/classes/META-INF/maven
