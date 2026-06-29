@@ -2,29 +2,23 @@ package com.mkpoutoe.hibernate.hibernate_first_project;
 
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
-import org.hibernate.cfg.Configuration;
+import com.mkpoutoe.entity.Song;
+import com.mkpoutoe.utils.HibernateUtils;
 
-public class App 
+public class CreateApp 
 {
     public static void main( String[] args )
     {
+    	     	
+    	SessionFactory sessionFactory = HibernateUtils.getSessionFactory();
     	    	
-    	// Create configuration
-    	Configuration configuration = new Configuration();
-    	configuration.configure("hibernate.cfg.xml");
-    	configuration.addAnnotatedClass(Song.class);
-    	
-    	
-    	// Create session factory
-    	SessionFactory sessionFactory =  configuration.buildSessionFactory();
-    	
     	//Initialize the session object
     	Session session = sessionFactory.openSession();
     	
         Song song1 = new Song();
-        song1.setId(2);  
-        song1.setSongName("Thunder");
-        song1.setArtist("Imagine Dragons");
+        song1.setId(1);  
+        song1.setSongName("Better");
+        song1.setArtist("Khalid");
         
         session.beginTransaction();
         session.persist(song1);
@@ -35,4 +29,6 @@ public class App
         session.close();
         
     }
+    
+    
 }

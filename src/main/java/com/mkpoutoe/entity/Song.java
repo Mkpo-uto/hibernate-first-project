@@ -1,4 +1,4 @@
-package com.mkpoutoe.hibernate.hibernate_first_project;
+package com.mkpoutoe.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -34,6 +34,11 @@ public class Song {
 	}
 	public void setArtist(String artist) {
 		this.artist = artist;
+	}
+	
+	@Override
+	public String toString() {
+		return "Song [id=" + id + ", songName=" + songName + ", artist=" + artist + "]";
 	}
 	
 
